@@ -1,0 +1,40 @@
+Zephron Portal Enterprise License
+
+Copyright (c) 2026 Vahagn Madatyan. All rights reserved.
+
+This software and associated documentation files (the "Software") are the
+exclusive proprietary property of Vahagn Madatyan.
+
+STRICTLY PROPRIETARY — NO OPEN SOURCE RIGHTS GRANTED
+
+1. LICENSE GRANT
+   Use of this Software requires a valid commercial license agreement.
+   No rights are granted under this license without a signed agreement
+   between you and the Licensor.
+
+2. PERMITTED USE
+   Licensed users may deploy the Software solely for the purposes
+   outlined in their commercial license agreement, including:
+   - Internal business operations
+   - White-label deployment for managed service provider (MSP) customers
+   - Customer-facing NaaS portal operations
+
+3. RESTRICTIONS
+   You may NOT:
+   - Copy, modify, merge, publish, distribute, sublicense, or sell
+     copies of the Software without written authorization
+   - Reverse engineer, decompile, or disassemble the Software
+   - Remove or alter any proprietary notices
+   - Use the Software outside the scope of your license agreement
+   - Share access credentials or license keys with unlicensed parties
+
+4. WHITE-LABEL RIGHTS
+   White-label deployment rights are available under a separate
+   MSP Partner Agreement. Contact the Licensor for details.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+For licensing and partnership inquiries, contact: vahagn@vahagn.dev

@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# build
+dist/
+build/
+*.egg-info/
+.next/
+.nuxt/
+.output/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# ide
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# os
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/
+
+# coverage
+coverage/
+.coverage
+htmlcov/
+
+# docker
+.docker/
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*

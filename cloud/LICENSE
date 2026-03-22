@@ -1,0 +1,39 @@
+Zephron Cloud Enterprise License
+
+Copyright (c) 2026 Vahagn Madatyan
+
+This software and associated documentation files (the "Software") are the
+proprietary property of Vahagn Madatyan. The Software is licensed, not sold.
+
+Permission is hereby granted to use this Software under the following terms:
+
+1. COMMUNITY EDITION (Free Tier)
+   You may use the Community Edition of the Software free of charge for
+   personal, educational, or evaluation purposes. The Community Edition
+   includes limited features as described in the documentation.
+
+2. ENTERPRISE EDITION (Paid Tier)
+   Use of the Enterprise Edition requires a valid commercial license
+   purchased from the Licensor. Enterprise features are restricted to
+   licensed users only.
+
+3. RESTRICTIONS
+   You may NOT:
+   - Redistribute, sublicense, or sell copies of the Software
+   - Remove or alter any proprietary notices or labels on the Software
+   - Use the Enterprise Edition features without a valid license key
+   - Modify or create derivative works of the Software for distribution
+   - Host the Software as a service for third parties without written consent
+
+4. CONTRIBUTIONS
+   Contributions to this repository are welcome under a Contributor License
+   Agreement (CLA). By submitting a contribution, you grant the Licensor a
+   perpetual, irrevocable, worldwide license to use, modify, and distribute
+   your contribution as part of the Software.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+For licensing inquiries, contact: vahagn@vahagn.dev
